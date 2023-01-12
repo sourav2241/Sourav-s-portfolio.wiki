@@ -14,6 +14,8 @@ This is my first Github portfolio.
 
 ##### Title 4
 
+![my first sample](https://github.com/sourav2241/Sourav-s-portfolio/blob/main/BIM%20and%20its%20impact%20on%20construction%20industry.docx)
+
 In case of any difficulties, please reach out to [sourav_mond@live.com](mailto:sourav_mond@live.com)
 
 
