@@ -14,7 +14,7 @@ This is my first Github portfolio.
 
 <div align="left">
             <a href="https://www.youtube.com/watch?v=qnnkAWP55Ww">
-
+                    <img src="https://img.youtube.com/vi/qnnkAWP55Ww/0.jpg" style="width:100%;">
              </a>
 </div>
 
