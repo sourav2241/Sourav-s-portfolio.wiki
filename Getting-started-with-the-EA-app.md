@@ -53,7 +53,7 @@ Before you add a friend, you'll need to be logged in to your EA account.
 
 3. Select **Find friends** on the profile menu. 
 
-4. In the search bar, enter your friend's name, email address, or their EA ID. 
+4. In the search bar, enter your friend's name, email address, or EA ID. 
 
 ![image](https://user-images.githubusercontent.com/122509726/212818160-8efeaa6e-b317-427c-8e63-516a04efdd9c.png)
 
@@ -73,5 +73,13 @@ Before you set your status, you'll need to be logged in to your EA account.
 
 ### Steps
 
-1. 
+1. Open the EA app.
+
+2. Click on the profile icon to open the profile menu.
+![image](https://user-images.githubusercontent.com/122509726/212817222-34c72897-4548-437a-8272-2210f702836f.png)
+
+3. You'll see a drop-down menu with the options "Invisible", "Online", and "Away". Select the status you wish to display.
+
+![image](https://user-images.githubusercontent.com/122509726/213159926-f9adab13-30d4-4bec-a956-2ab9bf385523.png)
+
 
