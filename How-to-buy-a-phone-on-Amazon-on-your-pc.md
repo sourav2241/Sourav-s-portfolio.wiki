@@ -1,7 +1,9 @@
 ### Introduction
 Amazon is an online marketplace where you can buy a wide range of products from multiple sellers and have them delivered to your doorstep. You can access Amazon on your browser or on your phone through the Amazon app. If you use the app, you can download it from Playstore for an android phone or the apple store if you have an iPhone. 
 
-Before you buy anything on Amazon, you will need to create an account. 
+In this guide, we will look at how to buy a mobile on Amazon on your pc. 
+
+Before you buy anything on Amazon, you will need to have an account on the platform. 
 
 ### Detailed overview
 This guide will cover:
@@ -13,7 +15,6 @@ This guide will cover:
 In this topic, we'll look at the steps you need to follow to create a new account.
 
 ### Steps
-#### For PC
 
 1. Open [www.amazon.in](www.amazon.in) on your browser. 
 2. The Amazon home screen will open up. Drag your cursor to the **Hello Sign in** button.
@@ -43,7 +44,6 @@ Here you will find the steps to buy a phone on Amazon.
 Before you buy a phone, you need to login with a working Amazon account.
 
 ### Steps
-#### For PC
 
 1. Open [www.amazon.in](www.amazon.in) on your browser. 
 2. The Amazon home screen will open up. Drag your cursor to the **Hello Sign in** button.
